@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyClasses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>📚 MyClasses</h2>
+
+        <ul>
+            <li class="active">🏠 Dashboard</li>
+            <li>👨‍🏫 Turmas</li>
+            <li>👨‍🎓 Alunos</li>
+            <li>📝 Atividades</li>
+            <li>📊 Notas</li>
+            <li>📈 Desempenho</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <header>
+            <h1>Painel do Professor</h1>
+            <button onclick="mostrarMensagem()">+ Nova Turma</button>
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Turmas</h3>
+                <p>5</p>
+            </div>
+
+            <div class="card">
+                <h3>Alunos</h3>
+                <p>128</p>
+            </div>
+
+            <div class="card">
+                <h3>Atividades</h3>
+                <p>32</p>
+            </div>
+
+            <div class="card">
+                <h3>Média Geral</h3>
+                <p>82%</p>
+            </div>
+
+        </section>
+
+        <section class="turmas">
+
+            <h2>Minhas Turmas</h2>
+
+            <div class="turma-grid">
+
+                <div class="turma-card">
+                    <h3>1º Ano Informática</h3>
+                    <p>28 alunos</p>
+                    <button>Ver Turma</button>
+                </div>
+
+                <div class="turma-card">
+                    <h3>2º Ano Redes</h3>
+                    <p>25 alunos</p>
+                    <button>Ver Turma</button>
+                </div>
+
+                <div class="turma-card">
+                    <h3>3º Ano Desenvolvimento</h3>
+                    <p>31 alunos</p>
+                    <button>Ver Turma</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="atividades">
+
+            <h2>Atividades Recentes</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Atividade</th>
+                        <th>Turma</th>
+                        <th>Prazo</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Quiz Segurança Digital</td>
+                        <td>1º Ano</td>
+                        <td>30/05/2026</td>
+                        <td><span class="status">Aberta</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Trabalho HTML</td>
+                        <td>2º Ano</td>
+                        <td>02/06/2026</td>
+                        <td><span class="status">Aberta</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Projeto PHP</td>
+                        <td>3º Ano</td>
+                        <td>05/06/2026</td>
+                        <td><span class="status fechado">Finalizada</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
